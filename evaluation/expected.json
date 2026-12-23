@@ -1,0 +1,13 @@
+{
+  "vehicle_marker": "V17",
+  "entry_frames": ["F002", "F009"],
+  "exit_frames": ["F006"],
+  "unconfirmed_identity": ["F008"],
+  "brief_wait": ["F013", "F014"],
+  "alerts": [
+    {"rule": "loitering", "first_frame": "F023", "evidence": ["F017", "F018", "F019", "F020", "F021", "F022", "F023"]},
+    {"rule": "restricted_access", "first_frame": "F026", "evidence": ["F026"]},
+    {"rule": "smoke", "first_frame": "F029", "evidence": ["F029"]},
+    {"rule": "low_battery", "first_frame": "F031", "evidence": ["F031"]}
+  ]
+}

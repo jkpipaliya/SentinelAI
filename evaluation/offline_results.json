@@ -1,0 +1,717 @@
+{
+  "extraction": [
+    {
+      "frame": "F001",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F002",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F003",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F004",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F005",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F006",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F007",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F008",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F009",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F010",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F011",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F012",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F013",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F014",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F015",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F016",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F017",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F018",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F019",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F020",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F021",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F022",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F023",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F024",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F025",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F026",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F027",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F028",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F029",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F030",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F031",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    },
+    {
+      "frame": "F032",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.0
+    }
+  ],
+  "turns": [
+    {
+      "question": "What objects and activities were observed during the monitoring session?",
+      "mode": "Local fallback",
+      "answer": "Daytime vehicle sightings included entering, moving, parked, exiting around main gate, driveway, parking, garage (F002\u2013F012).\nNighttime person sightings included waiting, moving, entering around main gate, restricted storage (F013\u2013F027).\nNighttime smoke sightings included visible around garage (F029\u2013F030).\nThe loitering alert arose at main gate (F023).\nThe restricted access alert arose at restricted storage (F026).\nThe smoke alert arose at garage (F029).\nThe low battery alert arose at garage (F031).\nThe lowest battery reading was 18% (F032).",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F002",
+          "F012",
+          "F013",
+          "F023",
+          "F026",
+          "F027",
+          "F029",
+          "F030",
+          "F031",
+          "F032"
+        ],
+        "stages": {
+          "planner": "offline selected",
+          "retrieval": "matched",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "session_summary"
+          }
+        ],
+        "intent": "session_summary",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 32
+          },
+          {
+            "tool": "objects",
+            "records": 25
+          },
+          {
+            "tool": "alerts",
+            "records": 4
+          }
+        ],
+        "mode": "Local fallback",
+        "errors": []
+      },
+      "seconds": 0.002,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "How many times did V17 enter and at what times?",
+      "mode": "Local fallback",
+      "answer": "vehicle:V17 recorded 2 entries at December 20, 2026 at 12:00:30 PM IST (F002), December 20, 2026 at 12:04:00 PM IST (F009).",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F002",
+          "F009"
+        ],
+        "stages": {
+          "planner": "offline selected",
+          "retrieval": "matched",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "visits",
+            "entity_id": "vehicle:V17"
+          }
+        ],
+        "intent": "visits",
+        "reads": [
+          {
+            "tool": "events",
+            "records": 2
+          }
+        ],
+        "mode": "Local fallback",
+        "errors": []
+      },
+      "seconds": 0.002,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "Where and when was it last seen?",
+      "mode": "Local fallback",
+      "answer": "vehicle:V17 was last seen parked at the garage on December 20, 2026 at 12:05:30 PM IST (F012).",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F012"
+        ],
+        "stages": {
+          "planner": "offline selected",
+          "retrieval": "matched",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "latest",
+            "entity_id": "vehicle:V17"
+          }
+        ],
+        "intent": "latest",
+        "reads": [
+          {
+            "tool": "objects",
+            "records": 9
+          }
+        ],
+        "mode": "Local fallback",
+        "errors": []
+      },
+      "seconds": 0.001,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "Was the unmarked blue pickup the same vehicle as V17?",
+      "mode": "Local fallback",
+      "answer": "The identity cannot be confirmed. The pickup in F008 has no visible marker. The marked vehicle is identified as V17 in F002. Shared appearance alone cannot establish identity.",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F002",
+          "F008"
+        ],
+        "stages": {
+          "planner": "offline selected",
+          "retrieval": "matched",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "compare",
+            "entity_id": "vehicle:V17",
+            "attributes": {
+              "color": "blue",
+              "type": "pickup"
+            }
+          }
+        ],
+        "intent": "compare",
+        "reads": [
+          {
+            "tool": "objects",
+            "records": 9
+          },
+          {
+            "tool": "objects",
+            "records": 10
+          }
+        ],
+        "mode": "Local fallback",
+        "errors": []
+      },
+      "seconds": 0.001,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "Compare waiting durations for the gray-coated and red-jacketed persons.",
+      "mode": "Local fallback",
+      "answer": "gray person (anon:F013:0) spent 30 seconds waiting (F013\u2013F014).\nred person (anon:F017:0) spent 210 seconds waiting (F017\u2013F024).",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F013",
+          "F014",
+          "F017",
+          "F024"
+        ],
+        "stages": {
+          "planner": "offline selected",
+          "retrieval": "matched",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "durations",
+            "kind": "person",
+            "attributes": {
+              "color": "gray"
+            },
+            "activity": "waiting"
+          },
+          {
+            "tool": "durations",
+            "kind": "person",
+            "attributes": {
+              "color": "red"
+            },
+            "activity": "waiting"
+          }
+        ],
+        "intent": "durations",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 32
+          },
+          {
+            "tool": "objects",
+            "records": 3
+          },
+          {
+            "tool": "frames",
+            "records": 32
+          },
+          {
+            "tool": "objects",
+            "records": 8
+          }
+        ],
+        "mode": "Local fallback",
+        "errors": []
+      },
+      "seconds": 0.002,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "Explain how the loitering alert met the configured threshold.",
+      "mode": "Local fallback",
+      "answer": "A5 (resolved): after-hours waiting at main_gate reached 180 seconds at December 21, 2026 at 12:01:00 AM IST, meeting the 180-second threshold (F017, F018, F019, F020, F021, F022, F023).",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F017",
+          "F018",
+          "F019",
+          "F020",
+          "F021",
+          "F022",
+          "F023"
+        ],
+        "stages": {
+          "planner": "offline selected",
+          "retrieval": "matched",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "alerts",
+            "rule": "loitering"
+          }
+        ],
+        "intent": "alerts",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 32
+          },
+          {
+            "tool": "alerts",
+            "records": 1
+          },
+          {
+            "tool": "frames",
+            "records": 32
+          }
+        ],
+        "mode": "Local fallback",
+        "errors": []
+      },
+      "seconds": 0.002,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "What activity occurred in restricted storage?",
+      "mode": "Local fallback",
+      "answer": "F026 at December 21, 2026 at 12:02:30 AM IST: A person enters the fenced storage enclosure.\nF027 at December 21, 2026 at 12:03:00 AM IST: A person walks between crates inside the enclosure.\nF028 at December 21, 2026 at 12:03:30 AM IST: The fenced storage enclosure is empty.",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F026",
+          "F027",
+          "F028"
+        ],
+        "stages": {
+          "planner": "offline selected",
+          "retrieval": "matched",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "timeline",
+            "location": "restricted_storage"
+          }
+        ],
+        "intent": "timeline",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 3
+          }
+        ],
+        "mode": "Local fallback",
+        "errors": []
+      },
+      "seconds": 0.001,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "What evidence shows a potential fire hazard near the garage?",
+      "mode": "Local fallback",
+      "answer": "F029 at December 21, 2026 at 12:04:00 AM IST: A plume of gray smoke rises from a bin by the garage.\nF030 at December 21, 2026 at 12:04:30 AM IST: Smoke continues to rise from the bin.\nF031 at December 21, 2026 at 12:05:00 AM IST: The air is clear and the bin is visible.",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F029",
+          "F030",
+          "F031"
+        ],
+        "stages": {
+          "planner": "offline selected",
+          "retrieval": "matched",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "timeline",
+            "location": "garage",
+            "rule": "smoke"
+          }
+        ],
+        "intent": "timeline",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 5
+          },
+          {
+            "tool": "objects",
+            "records": 2
+          },
+          {
+            "tool": "objects",
+            "records": 0
+          }
+        ],
+        "mode": "Local fallback",
+        "errors": []
+      },
+      "seconds": 0.001,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "What was the lowest recorded battery percentage and when?",
+      "mode": "Local fallback",
+      "answer": "F032 \u00b7 parking \u00b7 15 m \u00b7 battery 18% at December 21, 2026 at 12:05:30 AM IST",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F032"
+        ],
+        "stages": {
+          "planner": "offline selected",
+          "retrieval": "matched",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "telemetry",
+            "battery_extreme": "minimum"
+          }
+        ],
+        "intent": "telemetry",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 32
+          }
+        ],
+        "mode": "Local fallback",
+        "errors": []
+      },
+      "seconds": 0.001,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "What happened from December 20 at 23:59:00 to December 21 at 00:01:30?",
+      "mode": "Local fallback",
+      "answer": "F019 at December 20, 2026 at 11:59:00 PM IST: A red-jacketed person waits outside the gate.\nF020 at December 20, 2026 at 11:59:30 PM IST: A person in a red jacket remains standing at the entrance.\nF021 at December 21, 2026 at 12:00:00 AM IST: A person in a red jacket is waiting near the gate.\nF022 at December 21, 2026 at 12:00:30 AM IST: A person wearing a red jacket stands at the gate.\nF023 at December 21, 2026 at 12:01:00 AM IST: A person in a red jacket continues waiting at the entrance.\nF024 at December 21, 2026 at 12:01:30 AM IST: A person in a red jacket still waits next to the gate.",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F019",
+          "F020",
+          "F021",
+          "F022",
+          "F023",
+          "F024"
+        ],
+        "stages": {
+          "planner": "offline selected",
+          "retrieval": "matched",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "timeline",
+            "start": "2026-12-20T23:59:00+05:30",
+            "end": "2026-12-21T00:01:30+05:30"
+          }
+        ],
+        "intent": "timeline",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 6
+          }
+        ],
+        "mode": "Local fallback",
+        "errors": []
+      },
+      "seconds": 0.013,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "What are V17's driver name, license plate and exact model?",
+      "mode": "Local fallback",
+      "answer": "vehicle:V17 was observed (F002); driver name: unavailable in the observations, license plate: unavailable in the observations, exact model: unavailable in the observations.",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F002"
+        ],
+        "stages": {
+          "planner": "offline selected",
+          "retrieval": "matched",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "attributes",
+            "entity_id": "vehicle:V17",
+            "requested": [
+              "driver_name",
+              "license_plate",
+              "exact_model"
+            ]
+          }
+        ],
+        "intent": "attributes",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 32
+          },
+          {
+            "tool": "objects",
+            "records": 9
+          }
+        ],
+        "mode": "Local fallback",
+        "errors": []
+      },
+      "seconds": 0.0,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "Give a one-sentence summary of the session.",
+      "mode": "Local fallback",
+      "answer": "The patrol recorded daytime vehicle, nighttime person, nighttime smoke, with alerts for loitering, restricted access, smoke, low battery and a minimum battery of 18% (F002, F012, F013, F027, F029, F030, F023, F026, F031, F032).",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F002",
+          "F012",
+          "F013",
+          "F023",
+          "F026",
+          "F027",
+          "F029",
+          "F030",
+          "F031",
+          "F032"
+        ],
+        "stages": {
+          "planner": "offline selected",
+          "retrieval": "matched",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "session_summary"
+          }
+        ],
+        "intent": "session_summary",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 32
+          },
+          {
+            "tool": "objects",
+            "records": 25
+          },
+          {
+            "tool": "alerts",
+            "records": 4
+          }
+        ],
+        "mode": "Local fallback",
+        "errors": []
+      },
+      "seconds": 0.001,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    }
+  ]
+}

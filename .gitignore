@@ -1,0 +1,27 @@
+# Private reference materials and local configuration
+docs/refrence/
+docs/reference/
+*.pdf
+.env*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python and local tools
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage*
+htmlcov/
+.DS_Store
+.idea/
+.vscode/
+
+# Local monitoring state
+*.db
+*.db-*
+*.sqlite*
+*.log

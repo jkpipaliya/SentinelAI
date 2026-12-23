@@ -1,0 +1,269 @@
+{
+  "extraction": [
+    {
+      "frame": "F002",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.84
+    },
+    {
+      "frame": "F008",
+      "status": "complete",
+      "error": null,
+      "seconds": 0.45
+    },
+    {
+      "frame": "F017",
+      "status": "complete",
+      "error": null,
+      "seconds": 6.85
+    },
+    {
+      "frame": "F018",
+      "status": "complete",
+      "error": null,
+      "seconds": 6.85
+    },
+    {
+      "frame": "F019",
+      "status": "complete",
+      "error": null,
+      "seconds": 6.58
+    },
+    {
+      "frame": "F020",
+      "status": "complete",
+      "error": null,
+      "seconds": 6.74
+    },
+    {
+      "frame": "F021",
+      "status": "complete",
+      "error": null,
+      "seconds": 6.87
+    },
+    {
+      "frame": "F022",
+      "status": "complete",
+      "error": null,
+      "seconds": 6.71
+    },
+    {
+      "frame": "F023",
+      "status": "complete",
+      "error": null,
+      "seconds": 6.77
+    },
+    {
+      "frame": "F026",
+      "status": "complete",
+      "error": null,
+      "seconds": 6.73
+    },
+    {
+      "frame": "F027",
+      "status": "complete",
+      "error": null,
+      "seconds": 6.55
+    },
+    {
+      "frame": "F028",
+      "status": "complete",
+      "error": null,
+      "seconds": 6.26
+    },
+    {
+      "frame": "F032",
+      "status": "complete",
+      "error": null,
+      "seconds": 6.44
+    }
+  ],
+  "turns": [
+    {
+      "question": "Was the unmarked blue pickup the same vehicle as V17?",
+      "mode": "Groq retrieval",
+      "answer": "No, the identity cannot be confirmed; the pickup in F008 has no visible marker, and the marked vehicle is identified as V17 in F002, so shared appearance alone cannot establish identity.",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F002",
+          "F008"
+        ],
+        "stages": {
+          "planner": "live succeeded",
+          "retrieval": "matched",
+          "synthesis": "live succeeded",
+          "validation": "passed",
+          "plan_adjustment": "Removed requested metadata from a non-attribute operation"
+        },
+        "calls": [
+          {
+            "tool": "objects",
+            "attributes": {
+              "color": "blue",
+              "type": "pickup",
+              "marked": "false"
+            }
+          },
+          {
+            "tool": "compare",
+            "entity_id": "vehicle:V17",
+            "attributes": {
+              "color": "blue",
+              "type": "pickup"
+            }
+          }
+        ],
+        "intent": "objects",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 13
+          },
+          {
+            "tool": "objects",
+            "records": 0
+          },
+          {
+            "tool": "objects",
+            "records": 1
+          },
+          {
+            "tool": "objects",
+            "records": 2
+          }
+        ],
+        "mode": "Groq retrieval",
+        "errors": []
+      },
+      "seconds": 15.662,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "Explain how the loitering alert met the configured threshold.",
+      "mode": "Groq retrieval",
+      "answer": "The loitering alert was triggered because after\u2011hours waiting at main_gate reached 180 seconds on December 21, 2026 at 12:01:00\u202fAM IST, exactly meeting the configured 180\u2011second threshold (F017\u2013F023).",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F017",
+          "F018",
+          "F019",
+          "F020",
+          "F021",
+          "F022",
+          "F023"
+        ],
+        "stages": {
+          "planner": "live succeeded",
+          "retrieval": "matched",
+          "synthesis": "live succeeded",
+          "validation": "passed"
+        },
+        "calls": [
+          {
+            "tool": "alerts",
+            "rule": "loitering"
+          }
+        ],
+        "intent": "alerts",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 13
+          },
+          {
+            "tool": "alerts",
+            "records": 1
+          },
+          {
+            "tool": "frames",
+            "records": 13
+          }
+        ],
+        "mode": "Groq retrieval",
+        "errors": []
+      },
+      "seconds": 14.018,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "What activity occurred in restricted storage?",
+      "mode": "Groq retrieval \u00b7 local answer fallback",
+      "answer": "F026 at December 21, 2026 at 12:02:30 AM IST: A person enters the fenced storage enclosure.\nF027 at December 21, 2026 at 12:03:00 AM IST: A person walks between crates inside the enclosure.\nF028 at December 21, 2026 at 12:03:30 AM IST: The fenced storage enclosure is empty.",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F026",
+          "F027",
+          "F028"
+        ],
+        "stages": {
+          "planner": "live succeeded",
+          "retrieval": "matched",
+          "synthesis": "live succeeded",
+          "validation": "Invalid citations"
+        },
+        "calls": [
+          {
+            "tool": "timeline",
+            "location": "restricted_storage"
+          }
+        ],
+        "intent": "timeline",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 3
+          }
+        ],
+        "mode": "Groq retrieval \u00b7 local answer fallback",
+        "errors": [
+          "validation: Invalid citations. Showing verified facts."
+        ]
+      },
+      "seconds": 12.955,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "What was the lowest recorded battery percentage and when?",
+      "mode": "Groq retrieval \u00b7 local answer fallback",
+      "answer": "F032 \u00b7 parking \u00b7 15 m \u00b7 battery 18% at December 21, 2026 at 12:05:30 AM IST",
+      "diagnostics": {
+        "retrieved_frame_ids": [
+          "F032"
+        ],
+        "stages": {
+          "planner": "live succeeded",
+          "retrieval": "matched",
+          "synthesis": "live succeeded",
+          "validation": "Invalid citations",
+          "plan_adjustment": "Removed requested metadata from a non-attribute operation"
+        },
+        "calls": [
+          {
+            "tool": "telemetry",
+            "battery_extreme": "minimum",
+            "start": "2026-01-01T00:00:00Z",
+            "end": "2026-12-20T18:35:30Z"
+          }
+        ],
+        "intent": "telemetry",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 13
+          }
+        ],
+        "mode": "Groq retrieval \u00b7 local answer fallback",
+        "errors": [
+          "validation: Invalid citations. Showing verified facts."
+        ]
+      },
+      "seconds": 13.9,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    }
+  ]
+}

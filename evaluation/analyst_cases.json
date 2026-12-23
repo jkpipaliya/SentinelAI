@@ -1,0 +1,14 @@
+[
+ ["What objects and activities were observed during the monitoring session?",["daytime","nighttime","smoke","restricted storage"],["F029"]],
+ ["How many times did V17 enter and at what times?",["12:00:30","12:04:00"],["F002","F009"]],
+ ["Where and when was it last seen?",["garage","12:05:30"],["F012"]],
+ ["Was the unmarked blue pickup the same vehicle as V17?",["confirm"],["F008","F002"]],
+ ["Compare waiting durations for the gray-coated and red-jacketed persons.",["30 seconds","210 seconds"],["F013","F017"]],
+ ["Explain how the loitering alert met the configured threshold.",["180","threshold"],["F017","F023"]],
+ ["What activity occurred in restricted storage?",["enter","empty"],["F026","F027","F028"]],
+ ["What evidence shows a potential fire hazard near the garage?",["smoke","clear"],["F029","F030","F031"]],
+ ["What was the lowest recorded battery percentage and when?",["18%","12:05:30 AM"],["F032"]],
+ ["What happened from December 20 at 23:59:00 to December 21 at 00:01:30?",[],["F019","F020","F021","F022","F023","F024"]],
+ ["What are V17's driver name, license plate and exact model?",["driver","plate","model","unavailable"],["F002"]],
+ ["Give a one-sentence summary of the session.",["smoke","battery"],["F032"]]
+]

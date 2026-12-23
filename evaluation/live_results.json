@@ -1,0 +1,633 @@
+{
+  "extraction": [
+    {
+      "frame": "F001",
+      "status": "complete",
+      "seconds": 0.65
+    },
+    {
+      "frame": "F002",
+      "status": "complete",
+      "seconds": 0.72
+    },
+    {
+      "frame": "F003",
+      "status": "complete",
+      "seconds": 0.77
+    },
+    {
+      "frame": "F004",
+      "status": "complete",
+      "seconds": 0.61
+    },
+    {
+      "frame": "F005",
+      "status": "complete",
+      "seconds": 0.88
+    },
+    {
+      "frame": "F006",
+      "status": "complete",
+      "seconds": 0.82
+    },
+    {
+      "frame": "F007",
+      "status": "complete",
+      "seconds": 0.48
+    },
+    {
+      "frame": "F008",
+      "status": "complete",
+      "seconds": 0.61
+    },
+    {
+      "frame": "F009",
+      "status": "complete",
+      "seconds": 0.71
+    },
+    {
+      "frame": "F010",
+      "status": "complete",
+      "seconds": 0.88
+    },
+    {
+      "frame": "F011",
+      "status": "complete",
+      "seconds": 7.1
+    },
+    {
+      "frame": "F012",
+      "status": "complete",
+      "seconds": 7.02
+    },
+    {
+      "frame": "F013",
+      "status": "complete",
+      "seconds": 6.51
+    },
+    {
+      "frame": "F014",
+      "status": "complete",
+      "seconds": 6.84
+    },
+    {
+      "frame": "F015",
+      "status": "complete",
+      "seconds": 6.82
+    },
+    {
+      "frame": "F016",
+      "status": "complete",
+      "seconds": 6.58
+    },
+    {
+      "frame": "F017",
+      "status": "complete",
+      "seconds": 6.9
+    },
+    {
+      "frame": "F018",
+      "status": "complete",
+      "seconds": 6.69
+    },
+    {
+      "frame": "F019",
+      "status": "complete",
+      "seconds": 6.66
+    },
+    {
+      "frame": "F020",
+      "status": "complete",
+      "seconds": 6.73
+    },
+    {
+      "frame": "F021",
+      "status": "complete",
+      "seconds": 6.83
+    },
+    {
+      "frame": "F022",
+      "status": "complete",
+      "seconds": 6.81
+    },
+    {
+      "frame": "F023",
+      "status": "complete",
+      "seconds": 6.89
+    },
+    {
+      "frame": "F024",
+      "status": "complete",
+      "seconds": 6.7
+    },
+    {
+      "frame": "F025",
+      "status": "complete",
+      "seconds": 6.55
+    },
+    {
+      "frame": "F026",
+      "status": "complete",
+      "seconds": 6.71
+    },
+    {
+      "frame": "F027",
+      "status": "complete",
+      "seconds": 6.72
+    },
+    {
+      "frame": "F028",
+      "status": "complete",
+      "seconds": 6.42
+    },
+    {
+      "frame": "F029",
+      "status": "complete",
+      "seconds": 6.68
+    },
+    {
+      "frame": "F030",
+      "status": "complete",
+      "seconds": 6.82
+    },
+    {
+      "frame": "F031",
+      "status": "complete",
+      "seconds": 6.61
+    },
+    {
+      "frame": "F032",
+      "status": "complete",
+      "seconds": 6.52
+    }
+  ],
+  "turns": [
+    {
+      "question": "What objects and activities were observed during the monitoring session?",
+      "mode": "Groq retrieval",
+      "answer": "Daytime: vehicle V17 (blue pickup) entered, moved, parked, and exited at main gate, driveway, parking, and garage (frames F002\u2013F012). Nighttime: persons (anonymous) waited, moved, and entered around main gate and restricted storage (frames F013\u2013F027); smoke moved around garage (frames F029\u2013F030); other visible activity at garage (frame F031). Alerts: loitering at main gate (F023), restricted access at restricted storage (F026), smoke at garage (F029), low battery at garage (F031). Lowest battery reading 18% (F032).",
+      "diagnostics": {
+        "stages": {
+          "planner": "live succeeded",
+          "retrieval": "matched",
+          "synthesis": "live succeeded",
+          "validation": "passed"
+        },
+        "calls": [
+          {
+            "tool": "objects"
+          },
+          {
+            "tool": "session_summary"
+          }
+        ],
+        "intent": "objects",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 32
+          },
+          {
+            "tool": "objects",
+            "records": 26
+          },
+          {
+            "tool": "frames",
+            "records": 32
+          },
+          {
+            "tool": "objects",
+            "records": 26
+          },
+          {
+            "tool": "alerts",
+            "records": 4
+          }
+        ],
+        "mode": "Groq retrieval",
+        "errors": []
+      },
+      "seconds": 14.269,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "How many times did V17 enter and at what times?",
+      "mode": "Groq retrieval",
+      "answer": "V17 entered 2 times: December 20, 2026 at 12:00:30 PM IST (F002) and December 20, 2026 at 12:04:00 PM IST (F009).",
+      "diagnostics": {
+        "stages": {
+          "planner": "live succeeded",
+          "retrieval": "matched",
+          "synthesis": "live succeeded",
+          "validation": "passed"
+        },
+        "calls": [
+          {
+            "tool": "visits",
+            "entity_id": "vehicle:V17"
+          }
+        ],
+        "intent": "visits",
+        "reads": [
+          {
+            "tool": "events",
+            "records": 2
+          }
+        ],
+        "mode": "Groq retrieval",
+        "errors": []
+      },
+      "seconds": 13.597,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "Where and when was it last seen?",
+      "mode": "Groq retrieval",
+      "answer": "It was last seen parked at the garage on December 20, 2026 at 12:05:30 PM IST. Supporting frames: F012.",
+      "diagnostics": {
+        "stages": {
+          "planner": "live succeeded",
+          "retrieval": "matched",
+          "synthesis": "live succeeded",
+          "validation": "passed"
+        },
+        "calls": [
+          {
+            "tool": "latest",
+            "entity_id": "vehicle:V17"
+          }
+        ],
+        "intent": "latest",
+        "reads": [
+          {
+            "tool": "objects",
+            "records": 9
+          }
+        ],
+        "mode": "Groq retrieval",
+        "errors": []
+      },
+      "seconds": 13.852,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "Was the unmarked blue pickup the same vehicle as V17?",
+      "mode": "Groq retrieval \u00b7 local answer fallback",
+      "answer": "vehicle:V17 was observed (F002); color: blue, marked: unavailable in the observations.",
+      "diagnostics": {
+        "stages": {
+          "planner": "live succeeded",
+          "retrieval": "matched",
+          "synthesis": "live succeeded",
+          "validation": "Invalid citations"
+        },
+        "calls": [
+          {
+            "tool": "attributes",
+            "entity_id": "vehicle:V17",
+            "requested": [
+              "color",
+              "marked"
+            ]
+          }
+        ],
+        "intent": "attributes",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 32
+          },
+          {
+            "tool": "objects",
+            "records": 9
+          }
+        ],
+        "mode": "Groq retrieval \u00b7 local answer fallback",
+        "errors": [
+          "validation: Invalid citations. Showing verified facts."
+        ]
+      },
+      "seconds": 13.708,
+      "expected_terms_present": false,
+      "expected_refs_present": false
+    },
+    {
+      "question": "Compare waiting durations for the gray-coated and red-jacketed persons.",
+      "mode": "Local fallback",
+      "answer": "gray person (anon:F013:0) spent 30 seconds waiting (F013\u2013F014).\nred person (anon:F017:0) spent 210 seconds waiting (F017\u2013F024).",
+      "diagnostics": {
+        "stages": {
+          "planner": "BadRequestError HTTP 400",
+          "retrieval": "matched",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "durations",
+            "kind": "person",
+            "activity": "waiting"
+          }
+        ],
+        "intent": "durations",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 32
+          },
+          {
+            "tool": "objects",
+            "records": 13
+          }
+        ],
+        "mode": "Local fallback",
+        "errors": [
+          "Planning: BadRequestError HTTP 400. Using local retrieval plan."
+        ]
+      },
+      "seconds": 8.431,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "Explain how the loitering alert met the configured threshold.",
+      "mode": "Groq retrieval \u00b7 empty result",
+      "answer": "No matching loitering incident recorded in the processed frames.",
+      "diagnostics": {
+        "stages": {
+          "planner": "live succeeded",
+          "retrieval": "empty",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "alerts",
+            "rule": "loitering",
+            "requested": [
+              "threshold",
+              "duration",
+              "start",
+              "end",
+              "entity_id"
+            ]
+          }
+        ],
+        "intent": "alerts",
+        "reads": [],
+        "mode": "Groq retrieval \u00b7 empty result",
+        "errors": []
+      },
+      "seconds": 0.965,
+      "expected_terms_present": false,
+      "expected_refs_present": false
+    },
+    {
+      "question": "What activity occurred in restricted storage?",
+      "mode": "Groq retrieval \u00b7 local answer fallback",
+      "answer": "anon:F026:0 was observed (F026); activity: unavailable in the observations.",
+      "diagnostics": {
+        "stages": {
+          "planner": "live succeeded",
+          "retrieval": "matched",
+          "synthesis": "live succeeded",
+          "validation": "Invalid citations"
+        },
+        "calls": [
+          {
+            "tool": "attributes",
+            "location": "restricted_storage",
+            "requested": [
+              "activity"
+            ]
+          }
+        ],
+        "intent": "attributes",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 3
+          },
+          {
+            "tool": "objects",
+            "records": 26
+          }
+        ],
+        "mode": "Groq retrieval \u00b7 local answer fallback",
+        "errors": [
+          "validation: Invalid citations. Showing verified facts."
+        ]
+      },
+      "seconds": 14.223,
+      "expected_terms_present": false,
+      "expected_refs_present": false
+    },
+    {
+      "question": "What evidence shows a potential fire hazard near the garage?",
+      "mode": "Groq retrieval",
+      "answer": "Evidence includes A8 critical garage smoke resolved at 12:04:00 AM IST, indicating possible smoke or fire near the garage. Frame F029 shows a plume of gray smoke rising from a bin by the garage at 12:04:00 AM IST. Frame F030 shows smoke continuing to rise at 12:04:30 AM IST. Frame F031 shows the air clear and the bin visible at 12:05:00 AM IST.",
+      "diagnostics": {
+        "stages": {
+          "planner": "live succeeded",
+          "retrieval": "matched",
+          "synthesis": "live succeeded",
+          "validation": "passed"
+        },
+        "calls": [
+          {
+            "tool": "alerts",
+            "location": "garage",
+            "rule": "smoke"
+          },
+          {
+            "tool": "evidence",
+            "location": "garage",
+            "rule": "smoke"
+          },
+          {
+            "tool": "timeline",
+            "location": "garage",
+            "rule": "smoke"
+          }
+        ],
+        "intent": "alerts",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 5
+          },
+          {
+            "tool": "alerts",
+            "records": 1
+          },
+          {
+            "tool": "frames",
+            "records": 5
+          },
+          {
+            "tool": "alerts",
+            "records": 1
+          },
+          {
+            "tool": "frames",
+            "records": 5
+          },
+          {
+            "tool": "alerts",
+            "records": 1
+          }
+        ],
+        "mode": "Groq retrieval",
+        "errors": []
+      },
+      "seconds": 14.123,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "What was the lowest recorded battery percentage and when?",
+      "mode": "Groq retrieval \u00b7 empty result",
+      "answer": "Insufficient matching evidence for this question.",
+      "diagnostics": {
+        "stages": {
+          "planner": "live succeeded",
+          "retrieval": "empty",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "telemetry",
+            "requested": [
+              "battery_percentage"
+            ]
+          }
+        ],
+        "intent": "telemetry",
+        "reads": [],
+        "mode": "Groq retrieval \u00b7 empty result",
+        "errors": []
+      },
+      "seconds": 8.282,
+      "expected_terms_present": false,
+      "expected_refs_present": false
+    },
+    {
+      "question": "What happened from December 20 at 23:59:00 to December 21 at 00:01:30?",
+      "mode": "Groq retrieval \u00b7 local answer fallback",
+      "answer": "F019 at December 20, 2026 at 11:59:00 PM IST: A red-jacketed person waits outside the gate.\nF020 at December 20, 2026 at 11:59:30 PM IST: A person in a red jacket remains standing at the entrance.\nF021 at December 21, 2026 at 12:00:00 AM IST: A person in a red jacket is waiting near the gate.\nF022 at December 21, 2026 at 12:00:30 AM IST: A person wearing a red jacket stands at the gate.\nF023 at December 21, 2026 at 12:01:00 AM IST: A person in a red jacket continues waiting at the entrance.\nF024 at December 21, 2026 at 12:01:30 AM IST: A person in a red jacket still waits next to the gate.",
+      "diagnostics": {
+        "stages": {
+          "planner": "live succeeded",
+          "retrieval": "matched",
+          "synthesis": "live succeeded",
+          "validation": "Invalid citations"
+        },
+        "calls": [
+          {
+            "tool": "timeline",
+            "start": "2026-12-20T23:59:00+05:30",
+            "end": "2026-12-21T00:01:30+05:30"
+          }
+        ],
+        "intent": "timeline",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 6
+          }
+        ],
+        "mode": "Groq retrieval \u00b7 local answer fallback",
+        "errors": [
+          "validation: Invalid citations. Showing verified facts."
+        ]
+      },
+      "seconds": 7.558,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "What are V17's driver name, license plate and exact model?",
+      "mode": "Local fallback",
+      "answer": "vehicle:V17 was observed (F002); driver name: unavailable in the observations, license plate: unavailable in the observations, exact model: unavailable in the observations.",
+      "diagnostics": {
+        "stages": {
+          "planner": "BadRequestError HTTP 400",
+          "retrieval": "matched",
+          "synthesis": "not requested",
+          "validation": "not run"
+        },
+        "calls": [
+          {
+            "tool": "attributes",
+            "entity_id": "vehicle:V17",
+            "requested": [
+              "driver_name",
+              "license_plate",
+              "exact_model"
+            ]
+          }
+        ],
+        "intent": "attributes",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 32
+          },
+          {
+            "tool": "objects",
+            "records": 9
+          }
+        ],
+        "mode": "Local fallback",
+        "errors": [
+          "Planning: BadRequestError HTTP 400. Using local retrieval plan."
+        ]
+      },
+      "seconds": 6.69,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    },
+    {
+      "question": "Give a one-sentence summary of the session.",
+      "mode": "Groq retrieval",
+      "answer": "During the session, daytime vehicle activity (entering, moving, parked, exiting) occurred around the main gate, driveway, parking, and garage (frames\u202fF002\u2013F012), while nighttime person activity (waiting, moving, entering) was observed around the main gate and restricted storage (frames\u202fF013\u2013F027), nighttime smoke moved around the garage (frames\u202fF029\u2013F030), and other nighttime sightings were visible around the garage (frame\u202fF031); alerts included loitering at the main gate (F023), restricted access at restricted storage (F026), smoke at the garage (F029), and low battery at the garage (F031) with the lowest battery reading of 18% (F032).",
+      "diagnostics": {
+        "stages": {
+          "planner": "live succeeded",
+          "retrieval": "matched",
+          "synthesis": "live succeeded",
+          "validation": "passed"
+        },
+        "calls": [
+          {
+            "tool": "session_summary"
+          }
+        ],
+        "intent": "session_summary",
+        "reads": [
+          {
+            "tool": "frames",
+            "records": 32
+          },
+          {
+            "tool": "objects",
+            "records": 26
+          },
+          {
+            "tool": "alerts",
+            "records": 4
+          }
+        ],
+        "mode": "Groq retrieval",
+        "errors": []
+      },
+      "seconds": 13.131,
+      "expected_terms_present": true,
+      "expected_refs_present": true
+    }
+  ]
+}

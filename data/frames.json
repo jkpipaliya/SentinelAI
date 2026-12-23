@@ -1,0 +1,322 @@
+[
+  {
+    "frame_id": "F001",
+    "timestamp": "2026-12-20T12:00:00+05:30",
+    "description": "The open gate and road are clear.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 96
+    }
+  },
+  {
+    "frame_id": "F002",
+    "timestamp": "2026-12-20T12:00:30+05:30",
+    "description": "A blue pickup marked V17 enters through the gate.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 95
+    }
+  },
+  {
+    "frame_id": "F003",
+    "timestamp": "2026-12-20T12:01:00+05:30",
+    "description": "A blue pickup marked V17 moves along the driveway.",
+    "telemetry": {
+      "location": "driveway",
+      "altitude_m": 15,
+      "battery_pct": 94
+    }
+  },
+  {
+    "frame_id": "F004",
+    "timestamp": "2026-12-20T12:01:30+05:30",
+    "description": "A blue pickup marked V17 is parked beside the curb.",
+    "telemetry": {
+      "location": "parking",
+      "altitude_m": 15,
+      "battery_pct": 93
+    }
+  },
+  {
+    "frame_id": "F005",
+    "timestamp": "2026-12-20T12:02:00+05:30",
+    "description": "A blue pickup marked V17 moves toward the exit.",
+    "telemetry": {
+      "location": "driveway",
+      "altitude_m": 15,
+      "battery_pct": 92
+    }
+  },
+  {
+    "frame_id": "F006",
+    "timestamp": "2026-12-20T12:02:30+05:30",
+    "description": "A blue pickup marked V17 exits through the gate.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 91
+    }
+  },
+  {
+    "frame_id": "F007",
+    "timestamp": "2026-12-20T12:03:00+05:30",
+    "description": "No vehicles or pedestrians are visible.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 90
+    }
+  },
+  {
+    "frame_id": "F008",
+    "timestamp": "2026-12-20T12:03:30+05:30",
+    "description": "An unmarked blue pickup passes on the public road outside.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 89
+    }
+  },
+  {
+    "frame_id": "F009",
+    "timestamp": "2026-12-20T12:04:00+05:30",
+    "description": "A blue pickup marked V17 enters the property.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 88
+    }
+  },
+  {
+    "frame_id": "F010",
+    "timestamp": "2026-12-20T12:04:30+05:30",
+    "description": "A blue pickup marked V17 moves toward the garage.",
+    "telemetry": {
+      "location": "driveway",
+      "altitude_m": 15,
+      "battery_pct": 87
+    }
+  },
+  {
+    "frame_id": "F011",
+    "timestamp": "2026-12-20T12:05:00+05:30",
+    "description": "A blue pickup marked V17 is parked by the garage.",
+    "telemetry": {
+      "location": "garage",
+      "altitude_m": 15,
+      "battery_pct": 86
+    }
+  },
+  {
+    "frame_id": "F012",
+    "timestamp": "2026-12-20T12:05:30+05:30",
+    "description": "A blue pickup marked V17 remains parked beside the garage.",
+    "telemetry": {
+      "location": "garage",
+      "altitude_m": 15,
+      "battery_pct": 85
+    }
+  },
+  {
+    "frame_id": "F013",
+    "timestamp": "2026-12-20T23:56:00+05:30",
+    "description": "A person in a gray coat waits outside the gate.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 56
+    }
+  },
+  {
+    "frame_id": "F014",
+    "timestamp": "2026-12-20T23:56:30+05:30",
+    "description": "A person in a gray coat stands waiting beside the gate.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 54
+    }
+  },
+  {
+    "frame_id": "F015",
+    "timestamp": "2026-12-20T23:57:00+05:30",
+    "description": "A person in a gray coat walks away down the street.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 52
+    }
+  },
+  {
+    "frame_id": "F016",
+    "timestamp": "2026-12-20T23:57:30+05:30",
+    "description": "The entrance is empty.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 50
+    }
+  },
+  {
+    "frame_id": "F017",
+    "timestamp": "2026-12-20T23:58:00+05:30",
+    "description": "A person in a red jacket waits by the gate.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 48
+    }
+  },
+  {
+    "frame_id": "F018",
+    "timestamp": "2026-12-20T23:58:30+05:30",
+    "description": "A person wearing a red jacket stands still at the gate.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 46
+    }
+  },
+  {
+    "frame_id": "F019",
+    "timestamp": "2026-12-20T23:59:00+05:30",
+    "description": "A red-jacketed person waits outside the gate.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 44
+    }
+  },
+  {
+    "frame_id": "F020",
+    "timestamp": "2026-12-20T23:59:30+05:30",
+    "description": "A person in a red jacket remains standing at the entrance.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 42
+    }
+  },
+  {
+    "frame_id": "F021",
+    "timestamp": "2026-12-21T00:00:00+05:30",
+    "description": "A person in a red jacket is waiting near the gate.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 40
+    }
+  },
+  {
+    "frame_id": "F022",
+    "timestamp": "2026-12-21T00:00:30+05:30",
+    "description": "A person wearing a red jacket stands at the gate.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 38
+    }
+  },
+  {
+    "frame_id": "F023",
+    "timestamp": "2026-12-21T00:01:00+05:30",
+    "description": "A person in a red jacket continues waiting at the entrance.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 36
+    }
+  },
+  {
+    "frame_id": "F024",
+    "timestamp": "2026-12-21T00:01:30+05:30",
+    "description": "A person in a red jacket still waits next to the gate.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 34
+    }
+  },
+  {
+    "frame_id": "F025",
+    "timestamp": "2026-12-21T00:02:00+05:30",
+    "description": "The gate area is empty.",
+    "telemetry": {
+      "location": "main_gate",
+      "altitude_m": 15,
+      "battery_pct": 32
+    }
+  },
+  {
+    "frame_id": "F026",
+    "timestamp": "2026-12-21T00:02:30+05:30",
+    "description": "A person enters the fenced storage enclosure.",
+    "telemetry": {
+      "location": "restricted_storage",
+      "altitude_m": 15,
+      "battery_pct": 30
+    }
+  },
+  {
+    "frame_id": "F027",
+    "timestamp": "2026-12-21T00:03:00+05:30",
+    "description": "A person walks between crates inside the enclosure.",
+    "telemetry": {
+      "location": "restricted_storage",
+      "altitude_m": 15,
+      "battery_pct": 28
+    }
+  },
+  {
+    "frame_id": "F028",
+    "timestamp": "2026-12-21T00:03:30+05:30",
+    "description": "The fenced storage enclosure is empty.",
+    "telemetry": {
+      "location": "restricted_storage",
+      "altitude_m": 15,
+      "battery_pct": 26
+    }
+  },
+  {
+    "frame_id": "F029",
+    "timestamp": "2026-12-21T00:04:00+05:30",
+    "description": "A plume of gray smoke rises from a bin by the garage.",
+    "telemetry": {
+      "location": "garage",
+      "altitude_m": 15,
+      "battery_pct": 24
+    }
+  },
+  {
+    "frame_id": "F030",
+    "timestamp": "2026-12-21T00:04:30+05:30",
+    "description": "Smoke continues to rise from the bin.",
+    "telemetry": {
+      "location": "garage",
+      "altitude_m": 15,
+      "battery_pct": 22
+    }
+  },
+  {
+    "frame_id": "F031",
+    "timestamp": "2026-12-21T00:05:00+05:30",
+    "description": "The air is clear and the bin is visible.",
+    "telemetry": {
+      "location": "garage",
+      "altitude_m": 15,
+      "battery_pct": 20
+    }
+  },
+  {
+    "frame_id": "F032",
+    "timestamp": "2026-12-21T00:05:30+05:30",
+    "description": "The parking area is empty.",
+    "telemetry": {
+      "location": "parking",
+      "altitude_m": 15,
+      "battery_pct": 18
+    }
+  }
+]
